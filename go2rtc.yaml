@@ -1,12 +1,13 @@
 streams:
   live:
-    - rtsps://bblp:${ACCESS_CODE}@${PRINTER_IP}:322/live/test01
+    # P2S 固件 01.03.00.00 起：8854 端口关闭，且请求行必须用 rtsps:// 前缀
+    # 下面两条为实测可用路径，按顺序尝试
     - rtsps://bblp:${ACCESS_CODE}@${PRINTER_IP}:322/streaming/live/1
-    - rtsps://bblp:${ACCESS_CODE}@${PRINTER_IP}:8854/live/test01
-    - rtsp://bblp:${ACCESS_CODE}@${PRINTER_IP}:322/live/test01
+    - rtsps://bblp:${ACCESS_CODE}@${PRINTER_IP}:322/live/test01
 
 api:
   listen: ":1984"
+  # 自定义网页目录（覆盖内置页面），使根路径直接显示直播
   static_dir: /app/www
 
 rtsp:
