@@ -45,8 +45,8 @@ docker run -d \
 | 观看方式 | 播放地址 (URL) | 推荐工具 |
 | :--- | :--- | :--- |
 | **标准 RTSP** | `rtsp://宿主机IP:8554/live` | PotPlayer, VLC, OBS, HA |
-| **网页直接看** | `http://宿主机IP:1984/stream.html?src=live` | Chrome, Firefox, 手机浏览器 |
-| **控制台预览** | `http://宿主机IP:1984` | Go2RTC 后台管理 |
+| **网页直接看** | `http://宿主机IP:1984` （打开即播放，无需加路径） | Chrome, Firefox, 手机浏览器 |
+| **播放器页面** | `http://宿主机IP:1984/stream.html?src=live` | 单独打开播放器 |
 
 
 
