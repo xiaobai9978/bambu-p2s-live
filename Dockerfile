@@ -6,6 +6,7 @@ RUN pip install paho-mqtt
 RUN curl -L https://github.com/AlexxIT/go2rtc/releases/download/v1.10.0/go2rtc_linux_amd64 -o /app/go2rtc \
     && chmod +x /app/go2rtc
 COPY wake_up.py .
+COPY watchdog.py .
 COPY go2rtc.yaml .
 COPY entrypoint.sh .
 RUN dos2unix entrypoint.sh && chmod +x entrypoint.sh
